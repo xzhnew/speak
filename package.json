@@ -6,6 +6,9 @@
     "@waline/vercel": "latest"
   },
   "overrides": {
-    "@mdit/plugin-katex": "0.23.4-cjs.0"
+    "@mdit/plugin-katex": "0.23.4-cjs.0",
+    "@mdit/plugin-mathjax": "0.23.4-cjs.0",
+    "@mdit/plugin-sub": "0.22.5-cjs.0",
+    "@mdit/plugin-sup": "0.22.5-cjs.0"
   }
 }
